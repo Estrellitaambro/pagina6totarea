@@ -1,0 +1,77 @@
+h1{
+    background: url("../imagen/fondo.jpg");
+
+    color: rgb(113, 31, 31);
+    text-align: center;
+    font-size: 60px;
+    font-family : 'Algerian' ;
+}
+
+
+   div{
+    width: 75%;
+   background: #3693f6;
+   margin: 25px;
+   padding: 15px;
+   border: 5px solid #21111a;
+    } 
+
+h2{
+    color: rgb(125, 98, 212);
+    text-align: left;
+    font-size: 35px;
+    font-family : 'Arial' ;
+
+}
+h3{
+
+    color: rgb(245, 16, 130);
+    text-align: left;
+    font-size: 35px;
+    font-family : 'Arial' ;
+
+}
+p{
+    color: rgb(15, 135, 221);
+    text-align: justify;
+    font-size: 18px;
+    font-family : 'Arial Black' ;
+}
+img{
+       width: 250px;
+       height: 250px;
+    margin: 30px ;
+    align-items: center;
+    border-radius: 40px;
+    border: 10px solid #0b060a;
+
+    }
+
+
+a{
+
+ font-size:25px ;
+text-decoration:none ;
+margin: 20px;
+background-color: rgb(84, 105, 157);
+padding: 5px;
+display: inline-block;
+color: #721010;
+box-shadow: 8px 8px 8px #f253b5 ;
+}
+
+a:hover{
+
+    box-shadow: 4px 4px 4px #f253b5;
+    background: rgb(14, 220, 120);
+    color: blue
+
+}  
+
+a:active{
+box-shadow: none;
+background: #14ebbc;
+color:rgb(220, 14, 154);
+
+
+}

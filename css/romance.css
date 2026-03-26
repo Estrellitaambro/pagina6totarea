@@ -1,0 +1,70 @@
+body{
+
+     background: url("../imagen/fondo romance.jpg");
+}
+    
+   div{
+    width: 75%;
+   background: #fb74b1;
+   margin: 25px;
+   padding: 15px;
+   border: 5px solid #07dc6a;
+    } 
+
+h1{
+   background: url("../imagen/fondo.jpg");
+    text-align: center;
+    font-size: 45px;
+    font-family : 'Jokerman' ;
+}
+
+h2{
+    color: rgb(231, 19, 97);
+    text-align: left;
+    font-size: 45px;
+    font-family : 'Broadway' ;
+}
+p{
+    color: rgb(236, 243, 244);
+    text-align: justify;
+    font-size: 25px;
+    font-family : 'Arial Black' ;
+}
+  
+    img{
+     width: 250px;
+    height: 250px;
+    margin: 30px ;
+    align-items: center;
+    border-radius: 40px;
+    border: 10px solid #ec58bd;
+
+    }
+
+    
+a{
+
+ font-size:25px ;
+text-decoration:none ;
+margin: 20px;
+background-color: rgb(12, 36, 98);
+padding: 5px;
+display: inline-block;
+color: #814242;
+box-shadow: 8px 8px 8px #09c4ca ;
+}
+
+a:hover{
+
+    box-shadow: 4px 4px 4px #06c267;
+    background: rgb(59, 8, 179);
+    color: rgb(14, 199, 245)
+
+}  
+
+a:active{
+box-shadow: none;
+background: #14ebbc;
+color:rgb(220, 14, 154);
+
+}
